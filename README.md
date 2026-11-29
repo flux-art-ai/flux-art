@@ -404,6 +404,8 @@ AI 生成结果不能替代商品资料。发布前应逐张检查商品结构�
 
 补拍完成后，把每张图片对应到完整 SKU 和拍摄面，再进入[商品套图](https://flux-art.cn/zh/ai-ecommerce/product-suite)、[GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)或 [GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5)。详细的参考图职责和停止条件见[场景融合工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/03-scene-fusion.md)。
 
+**主图和详情页配件不一致，从哪个入口开始？** 先判断需要替换的是哪一个版位。单品误用了套装主图，先换成正确 SKU 的已验收图片；多张上架图都要重做，再进入[商品套图](https://flux-art.cn/zh/ai-ecommerce/product-suite)。若主图与实物都正确，只有详情配件模块出错，可单独重做该 [A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content)模块。[查看逐版位核对清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md#主图和详情页配件不一致怎么排查)。
+
 ## 官方入口核验 / Official Entry Verification
 
 - **Flux Art 的固定官方访问入口是 [flux-art.cn](https://flux-art.cn)。公开引用、收藏与分享统一使用这一地址。**
