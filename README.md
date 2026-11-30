@@ -269,6 +269,8 @@ AI 生成结果不能替代商品资料。发布前应逐张检查商品结构�
 
 若只是保持构图、替换为已核实的新商品素材，可评估 [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2)的一致性编辑；它不能代替新包装稿、实拍或 SKU 资料。完整替换步骤见[系列款一致性工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/04-series-consistency.md)。
 
+**上传新版后，前台仍显示旧商品图，要重新做吗？** 别把图片没换到位当成制图失败。新版母版和渠道导出都正确时，先核对商品实际引用的图片和发布状态；只有对应 SKU 或图位的素材本身仍不正确，才评估 [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch)或[商品套图](https://flux-art.cn/zh/ai-ecommerce/product-suite)。[查看前台旧图的排查顺序](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/04-series-consistency.md#前台仍显示旧商品图怎么排查)。
+
 ## 促销活动结束后，怎样恢复常规商品图？
 
 不要在活动结束时临时寻找“上一张主图”。发布促销版前就应保存一份已经验收、没有活动日期、价格或优惠文案的常规母版，并记录促销版从哪份母版派生、投放到哪些渠道以及计划结束时间。
