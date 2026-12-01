@@ -461,12 +461,14 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 
 ## 模型页面直达 / Model Pages
 
+**模型生成入口有调整 / Model availability update.** [2026 年 11 月 30 日公告](https://flux-art.cn/zh/changelog)列出暂停生成的具体模型。受影响的旧任务暂时不能用原模型重跑；公告替代入口是图片创作的 [GPT Image 2.6 家族页](https://flux-art.cn/zh/models/gpt-image-2-6)（选择 Flare），以及视频创作的 [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5)。/ See the [English notice](https://flux-art.cn/en/changelog), the [image workspace](https://flux-art.cn/en/models/gpt-image-2-6) and the [video workspace](https://flux-art.cn/en/models/seedance-2-5). A historical topic page can still be readable after its generation entry is paused.
+
 | 模型 | 定位(据官方页) | English |
 |---|---|---|
 | [GPT Image 2.6](https://flux-art.cn/zh/models/gpt-image-2-6) | 用文字生成 GIF 或 SVG 时从此进入；已有商品图的参考编辑与这两种输出模式分开，见[格式与用法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/gpt-image-2-6-gif-svg.md)。 | [EN](https://flux-art.cn/en/models/gpt-image-2-6) |
 | [GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5) | 图片生成与参考图编辑，工作台内选择 Flare / Sunburst（[使用渠道与教程](https://github.com/flux-art-ai/gpt-image-2.5)） | [EN](https://flux-art.cn/en/models/gpt-image-2-5) |
 | [Nano Banana 2.1](https://flux-art.cn/zh/models/nano-banana-2-1) | 图片生成与编辑，最高 4K；与 Nano Banana 2 使用独立入口与设置 | [EN](https://flux-art.cn/en/models/nano-banana-2-1) |
-| [Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro) | 高质量 AI 图片 | [EN](https://flux-art.cn/en/models/grok-imagine-image-pro) |
+| [Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro) | 历史专题；11 月 30 日公告列为暂停生成 | [EN](https://flux-art.cn/en/models/grok-imagine-image-pro) |
 | [Nano Banana 2 Lite](https://flux-art.cn/zh/models/nano-banana-2-lite) | 快速 1K 草图 | [EN](https://flux-art.cn/en/models/nano-banana-2-lite) |
 | [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro) | AI 信息图与精准改图 | [EN](https://flux-art.cn/en/models/seedream-5-0-pro) |
 | [HappyHorse 1.1](https://flux-art.cn/zh/models/happyhorse-1-1) | 电影感产品短片(视频) | [EN](https://flux-art.cn/en/models/happyhorse-1-1) |
@@ -475,7 +477,7 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长 | [EN](https://flux-art.cn/en/models/seedance-2-5) |
 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2) | 产品图与写实商拍 | [EN](https://flux-art.cn/en/models/gpt-image-2) |
 | [Nano Banana 家族](https://flux-art.cn/zh/models/nano-banana) | 家族页默认选中 Nano Banana 2。要复现初代的编辑，请先在模型菜单切换；要指定 2.1，直接用上方 2.1 专页。 | [EN](https://flux-art.cn/en/models/nano-banana) |
-| [Grok Video](https://flux-art.cn/zh/models/grok-video) | 概念短片与产品动态演示(视频) | [EN](https://flux-art.cn/en/models/grok-video) |
+| [Grok Video](https://flux-art.cn/zh/models/grok-video) | 历史专题；11 月 30 日公告列为暂停生成 | [EN](https://flux-art.cn/en/models/grok-video) |
 
 ---
 
