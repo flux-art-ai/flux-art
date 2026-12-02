@@ -463,6 +463,8 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 
 **模型生成入口有调整 / Model availability update.** [2026 年 11 月 30 日公告](https://flux-art.cn/zh/changelog)列出暂停生成的具体模型。受影响的旧任务暂时不能用原模型重跑；公告替代入口是图片创作的 [GPT Image 2.6 家族页](https://flux-art.cn/zh/models/gpt-image-2-6)（选择 Flare），以及视频创作的 [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5)。/ See the [English notice](https://flux-art.cn/en/changelog), the [image workspace](https://flux-art.cn/en/models/gpt-image-2-6) and the [video workspace](https://flux-art.cn/en/models/seedance-2-5). A historical topic page can still be readable after its generation entry is paused.
 
+公告列的是完整型号，不是对整个家族的判定。例如，暂停列表的 Seedream 5.0 不等于 Seedream 5.0 Pro；Kling V2 Image 在图片列表，Kling V2 Master 在视频列表。核对时保留 Image、Pro、Master 等后缀，不按简称或数字判断。 / Match the full model name and media type. Do not apply the status of Seedream 5.0 to 5.0 Pro or confuse Kling V2 Image with the V2 Master video entry.
+
 | 模型 | 定位(据官方页) | English |
 |---|---|---|
 | [GPT Image 2.6](https://flux-art.cn/zh/models/gpt-image-2-6) | 用文字生成 GIF 或 SVG 时从此进入；已有商品图的参考编辑与这两种输出模式分开，见[格式与用法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/gpt-image-2-6-gif-svg.md)。 | [EN](https://flux-art.cn/en/models/gpt-image-2-6) |
