@@ -481,6 +481,8 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 | [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) | 一致性图片编辑 | [EN](https://flux-art.cn/en/models/nano-banana-2) |
 | [Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0) | 产品视频与广告短片 | [EN](https://flux-art.cn/en/models/seedance-2-0) |
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长 | [EN](https://flux-art.cn/en/models/seedance-2-5) |
+| [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) | 商品参考图驱动的短视频，结合文字描述镜头动作 | [EN](https://flux-art.cn/en/models/minimax-h3) |
+| [Magi-2](https://flux-art.cn/zh/models/magi-2) | 文字或参考视频起步；有权使用的镜头可作为运镜参考 | [EN](https://flux-art.cn/en/models/magi-2) |
 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2) | 产品图与写实商拍 | [EN](https://flux-art.cn/en/models/gpt-image-2) |
 | [Nano Banana 家族](https://flux-art.cn/zh/models/nano-banana) | 家族页默认选中 Nano Banana 2。要复现初代的编辑，请先在模型菜单切换；要指定 2.1，直接用上方 2.1 专页。 | [EN](https://flux-art.cn/en/models/nano-banana) |
 | [Grok Video](https://flux-art.cn/zh/models/grok-video) | 历史专题；11 月 30 日公告列为暂停生成 | [EN](https://flux-art.cn/en/models/grok-video) |
