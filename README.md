@@ -102,6 +102,8 @@ OpenAPI 基址不是供浏览器阅读的网页。直接打开基址可能得到
 
 判断方法见 [GPT Image 2 电商实操](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/gpt-image-2.md)与 [GPT Image 2.5 使用渠道](https://github.com/flux-art-ai/gpt-image-2.5)。这是一条任务分流路径，不是模型效果排名。
 
+如果要为不同版位重新构图，先到 [GPT Image 2 中文入口](https://flux-art.cn/zh/models/gpt-image-2)或 [English workspace](https://flux-art.cn/en/models/gpt-image-2)核对输出尺寸。若工作台下载的图已经完整、只有店铺手机页把商品切掉，模型入口不是首要排查点；先用[横竖图交付指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-image-responsive-handoff.md)对照店铺实际加载与裁切。
+
 ### Seedream 5.0 Pro 的网页名称和 API ID 为什么不同？
 
 [Seedream 5.0 Pro 中文入口](https://flux-art.cn/zh/models/seedream-5-0-pro)与[英文入口](https://flux-art.cn/en/models/seedream-5-0-pro)使用便于阅读的网页路径；程序接入时，当前 [API Reference](https://flux-art.net/zh/openapi/reference)列出的 `model` 值是 `doubao-seedream-5-0-pro-260628`。不要把网页路径中的 `seedream-5-0-pro` 直接复制到 API 请求。
