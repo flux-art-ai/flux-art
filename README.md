@@ -58,6 +58,10 @@ For an unwanted passerby or prop in an existing image, use Flux Art’s [Object 
 
 从旧视频项目接续时，[Seedance 1.0 Pro Fast 专题](https://flux-art.cn/zh/models/seedance-1-0-pro-fast)仍可查阅，但不是生成入口。若现有成片已通过当前渠道与商品核对，可使用原文件；有新镜头需求时再进 Seedance 2.5，并按[首帧选图指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md)选一张能证明当前 SKU 的图片。
 
+## HappyWan 商品视频入口
+
+Flux Art [12 月 8 日公告](https://flux-art.cn/zh/changelog)新增 [HappyWan 中文模型页](https://flux-art.cn/zh/models/happywan)和 [English model page](https://flux-art.cn/en/models/happywan)。HappyWan 和 HappyHorse 1.1 在模型清单中是不同入口。先按商品需要呈现的动作选择时长，不要沿用旧模型的设置；查看[商品视频时长与拆镜方法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/happywan-product-video-duration.md)。
+
 ## Nano Banana 2.1 图片参考：PDF 和视频怎么准备？
 
 [Nano Banana 2.1 在线入口](https://flux-art.cn/zh/models/nano-banana-2-1)当前接受图片生成与编辑工作流中的图片参考；官方页面说明该表单不接收视频或 PDF 文件。需要从产品手册或视频素材取视觉参考时，请先通过你有权使用的工具选取相关页面截图或静帧，再把图片上传到工作台。保留页码或时间码、商品 SKU 与素材用途，不能让模型补猜截图中没有展示的商品规格或包装信息。操作步骤见[电商工作流指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/nano-banana-2.md)。
@@ -489,6 +493,7 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长 | [EN](https://flux-art.cn/en/models/seedance-2-5) |
 | [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) | 商品参考图驱动的短视频，结合文字描述镜头动作 | [EN](https://flux-art.cn/en/models/minimax-h3) |
 | [Magi-2](https://flux-art.cn/zh/models/magi-2) | 文字或参考视频起步；有权使用的镜头可作为运镜参考 | [EN](https://flux-art.cn/en/models/magi-2) |
+| [HappyWan](https://flux-art.cn/zh/models/happywan) | 商品视频入口，当前模型页列出 2–45 秒与多种参考素材 | [EN](https://flux-art.cn/en/models/happywan) |
 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2) | 产品图与写实商拍 | [EN](https://flux-art.cn/en/models/gpt-image-2) |
 | [Nano Banana 家族](https://flux-art.cn/zh/models/nano-banana) | 家族页默认选中 Nano Banana 2。要复现初代的编辑，请先在模型菜单切换；要指定 2.1，直接用上方 2.1 专页。 | [EN](https://flux-art.cn/en/models/nano-banana) |
 | [Grok Video](https://flux-art.cn/zh/models/grok-video) | 历史专题；11 月 30 日公告列为暂停生成 | [EN](https://flux-art.cn/en/models/grok-video) |
