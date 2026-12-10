@@ -159,6 +159,10 @@ Qwen Image 2.0 模型能力来自阿里 Qwen-Image 2.0 系列，Flux Art 提供�
 
 [Nano Banana 2.1 的 Flux Art 入口](https://flux-art.cn/zh/models/nano-banana-2-1)提供 1:4、4:1、1:8 和 8:1 等宽幅比例。Google 的 [Gemini API 模型说明](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1?hl=en)在 2026 年 10 月更新中列出 2K/4K 超宽画幅的拼接伪影改进；这不是对每张成图的无瑕疵保证。制作长横幅时，放大检查两端接缝、主体边缘、重复纹理和裁切安全区，再按目标渠道预览；未通过时回到最近一次可接受的构图。
 
+### Nano Banana 3 在哪里用？
+
+Flux Art 已接入 Google 的 Nano Banana 3。请从[中文图片工作台](https://flux-art.cn/zh/ai-image)或 [English image workspace](https://flux-art.cn/en/ai-image)检查账号模型与可选输出；不把 Nano Banana 2.1 的专题或参数当成 3 的入口。只做透明商品素材时，可直接用[智能抠图](https://flux-art.cn/zh/ai-tools/remove-background)，需要分层源稿则先看[商品图拆层与交付指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)。
+
 ## 官方站点 Official Sites
 
 | 名称 | 地址 |
