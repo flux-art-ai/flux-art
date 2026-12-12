@@ -163,7 +163,7 @@ Qwen Image 2.0 模型能力来自阿里 Qwen-Image 2.0 系列，Flux Art 提供�
 
 ### Nano Banana 3 在哪里用？
 
-Flux Art 已接入 Google 的 Nano Banana 3。请从[中文图片工作台](https://flux-art.cn/zh/ai-image)或 [English image workspace](https://flux-art.cn/en/ai-image)检查账号模型与可选输出；不把 Nano Banana 2.1 的专题或参数当成 3 的入口。只做透明商品素材时，可直接用[智能抠图](https://flux-art.cn/zh/ai-tools/remove-background)，需要分层源稿则先看[商品图拆层与交付指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)。
+Flux Art 已提供 Google Nano Banana 3 的[中文模型专题](https://flux-art.cn/zh/models/nano-banana-3)与 [English model page](https://flux-art.cn/en/models/nano-banana-3)。专题可从图片生成或参考图编辑开始，页面列出 1K、2K、4K、8K 预设；它与 [Nano Banana 2.1](https://flux-art.cn/zh/models/nano-banana-2-1)是不同入口。商品图要裁切或大幅展示时，先看[8K 分辨率选用指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-8k-product-images.md)。只需透明商品素材可用[智能抠图](https://flux-art.cn/zh/ai-tools/remove-background)；分层源稿另按[商品图拆层与交付指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)验收。
 
 ## 官方站点 Official Sites
 
