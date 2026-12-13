@@ -58,6 +58,8 @@ For an unwanted passerby or prop in an existing image, use Flux Art’s [Object 
 
 从旧视频项目接续时，[Seedance 1.0 Pro Fast 专题](https://flux-art.cn/zh/models/seedance-1-0-pro-fast)仍可查阅，但不是生成入口。若现有成片已通过当前渠道与商品核对，可使用原文件；有新镜头需求时再进 Seedance 2.5，并按[首帧选图指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md)选一张能证明当前 SKU 的图片。
 
+**Seedance 2.5 Flash 在哪里用？** 从 [中文 Flash 专题](https://flux-art.cn/zh/models/seedance-2-5-flash)或 [English model page](https://flux-art.cn/en/models/seedance-2-5-flash)进入。它在 [Flux Art 上线公告](https://flux-art.cn/zh/changelog)中有单独入口，不要用 Seedance 2.5 旧链接或 GPT Image 2.5 图片页替代。要做商品横移或复用参考片的节奏，可看 [Flash 运镜方法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5-flash-product-camera.md)。
+
 ## HappyWan 商品视频入口
 
 Flux Art [12 月 8 日公告](https://flux-art.cn/zh/changelog)新增 [HappyWan 中文模型页](https://flux-art.cn/zh/models/happywan)和 [English model page](https://flux-art.cn/en/models/happywan)。HappyWan 和 HappyHorse 1.1 在模型清单中是不同入口。先按商品需要呈现的动作选择时长，不要沿用旧模型的设置；查看[商品视频时长与拆镜方法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/happywan-product-video-duration.md)。
