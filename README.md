@@ -10,6 +10,8 @@
 
 在 [Flux Art GPT Image 2.5 在线工作台](https://flux-art.cn/zh/models/gpt-image-2-5)选择 Flare 或 Sunburst，进行图片生成与参考图编辑。使用渠道、版本选择和逐步操作见 [GPT Image 2.5 使用指南仓库](https://github.com/flux-art-ai/gpt-image-2.5)；模型由 OpenAI 提供，本指南由 Flux Art 维护。
 
+**商品图要换背景，但条码必须保留？** 可从上方工作台或 [English workspace](https://flux-art.cn/en/models/gpt-image-2-5)试做背景；保留的应是同一 SKU 的原包装区域，不是重新生成的条纹。先用[条码保留与导出检查](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/product-barcode-editing.md)判断能否只改环境。
+
 ## GPT Image 2.6 图片生成与编辑入口
 
 [GPT Image 2.6 中文模型页](https://flux-art.cn/zh/models/gpt-image-2-6)与[英文模型页](https://flux-art.cn/en/models/gpt-image-2-6)是独立于 GPT Image 2 和 2.5 的版本入口。Flux Art 工作台当前提供 Flare / Sunburst、图片生成与参考图编辑，以及质量、尺寸选项；自定义宽高和当前可选项以模型页与工作台为准。原厂资料中的能力不代表平台已经开放对应按钮；选型和操作步骤见[电商工作流仓库模型速查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/README.md#模型选型速查)。
