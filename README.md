@@ -157,6 +157,8 @@ Qwen Image 2.0 模型能力来自阿里 Qwen-Image 2.0 系列，Flux Art 提供�
 
 同一 SKU 在暖光和中性光下看起来像两个颜色时，先拿实物核对颜色，再从 [Nano Banana 2.1 在线入口](https://flux-art.cn/zh/models/nano-banana-2-1)开始编辑。增传细节图、开启搜索或提高输出分辨率，都不能替你确定真实色号。[查看参考图颜色基准怎么选](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-color-conflict.md)。
 
+手机商品照在相册正确、上传预览却横了时，先把正确方向写入一个导出的图片副本。确认盒盖、标签和不对称部件的位置，再到 [Nano Banana 2.1 中文模型页](https://flux-art.cn/zh/models/nano-banana-2-1)或 [English model page](https://flux-art.cn/en/models/nano-banana-2-1)试传；输出画幅不能纠正参考图朝向。[参考图旋转排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-orientation.md)
+
 ### Nano Banana 2.1 的联网搜索能核验商品信息吗？
 
 不能把联网搜索当成商品资料来源。[Nano Banana 2.1 页面](https://flux-art.cn/zh/models/nano-banana-2-1)将网页搜索和图片搜索列为可选项，默认关闭；需要探索场景或视觉方向时，再按任务开启其中一项或两项。SKU、材质、尺寸、包装原文、价格、认证与配件清单仍以自己的实物、商品系统和已批准资料为准。记录本轮搜索设置，并在交付前对照真实商品复核图中事实；搜索开关不等于引用或事实核验。
