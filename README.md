@@ -112,6 +112,8 @@ OpenAPI 基址不是供浏览器阅读的网页。直接打开基址可能得到
 
 **要把商品展开与收起的状态排在一起？** 打开 [GPT Image 2 中文图片编辑](https://flux-art.cn/zh/models/gpt-image-2)或 [English image editor](https://flux-art.cn/en/models/gpt-image-2)前，先确认是否有同一商品的两张实拍。模型可试背景整理；缺少状态图时先补拍，不把生成的第二个状态当成实物证据。[前后对比图制作与验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-before-after.md)
 
+**商品图少了一个接口？** 先比较下载图和同款、同一面的实拍。下载图完整而店铺卡片少了一角，改版位；下载图本身改写了接口，就用正确原片回退，再考虑是否打开上方工作台重做背景。[接口数量、遮挡与错款排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-port-count.md)
+
 如果要为不同版位重新构图，先到 [GPT Image 2 中文入口](https://flux-art.cn/zh/models/gpt-image-2)或 [English workspace](https://flux-art.cn/en/models/gpt-image-2)核对输出尺寸。若工作台下载的图已经完整、只有店铺手机页把商品切掉，模型入口不是首要排查点；先用[横竖图交付指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-image-responsive-handoff.md)对照店铺实际加载与裁切。
 
 ### Seedream 5.0 Pro 的网页名称和 API ID 为什么不同？
