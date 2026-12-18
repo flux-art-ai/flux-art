@@ -12,6 +12,8 @@
 
 **商品图要换背景，但条码必须保留？** 可从上方工作台或 [English workspace](https://flux-art.cn/en/models/gpt-image-2-5)试做背景；保留的应是同一 SKU 的原包装区域，不是重新生成的条纹。先用[条码保留与导出检查](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/product-barcode-editing.md)判断能否只改环境。
 
+**换完背景，纸盒看起来开了？** 先用同版包装的未编辑实拍核对盖缝；店铺裁切不必重新出图，只有候选画出了开口时应回退原片。[包装封口排查](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/product-package-seal-editing.md)
+
 ## GPT Image 2.6 图片生成与编辑入口
 
 [GPT Image 2.6 中文模型页](https://flux-art.cn/zh/models/gpt-image-2-6)与[英文模型页](https://flux-art.cn/en/models/gpt-image-2-6)是独立于 GPT Image 2 和 2.5 的版本入口。Flux Art 工作台当前提供 Flare / Sunburst、图片生成与参考图编辑，以及质量、尺寸选项；自定义宽高和当前可选项以模型页与工作台为准。原厂资料中的能力不代表平台已经开放对应按钮；选型和操作步骤见[电商工作流仓库模型速查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/README.md#模型选型速查)。
