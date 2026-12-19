@@ -247,6 +247,8 @@ AI 生成结果不能替代商品资料。发布前应逐张检查商品结构�
 
 使用 [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch)时，先整理“一行一个完整 SKU”的清单，再按 Enter 逐条添加，或以逗号、分号、换行分隔后粘贴。一个完整标签对应一张图，当前生成数量受可用并发影响。不要把颜色和尺码拆成独立词让工具组合；“AI 自由设计 / 参考模板”控制的是工作方式，模板不会提供商品事实。提交前检查标签条数、实拍与预期输出数。
 
+**杯子同色但容量不同？** [进入 SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch)或 [English workspace](https://flux-art.cn/en/ai-ecommerce/sku-batch)前，先把每款真实商品图和容量资料分开，再共用布景与版式；想让买家比较大小，另做同尺度实拍，不按各自主图的像素高度判断。[同色不同容量的交付方法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/sku-batch-same-color-capacity.md)
+
 ## 已验收图片怎样整理成渠道交付包？
 
 同一张商品图进入不同渠道前，先复制为独立交付版本，不要覆盖已验收母版。每个渠道包应包含图片文件、完整 SKU 对照表、图片用途、尺寸与格式来源、验收结论和负责人；尺寸不能凭经验沿用，应在交付当天核对目标渠道及类目的当前要求。
