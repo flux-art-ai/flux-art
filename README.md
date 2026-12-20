@@ -112,6 +112,8 @@ OpenAPI 基址不是供浏览器阅读的网页。直接打开基址可能得到
 
 判断方法见 [GPT Image 2 电商实操](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/gpt-image-2.md)与 [GPT Image 2.5 使用渠道](https://github.com/flux-art-ai/gpt-image-2.5)。这是一条任务分流路径，不是模型效果排名。
 
+**商品详情页需要一张做工特写？** 原片裁后清楚就直接用；针脚或纹理没拍清就补拍。只有需要整理真实特写的背景时，再打开 [GPT Image 2 中文](https://flux-art.cn/zh/models/gpt-image-2)或 [English editor](https://flux-art.cn/en/models/gpt-image-2)。[查看裁切与补拍的判断方法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-detail-closeup.md)
+
 **要把商品展开与收起的状态排在一起？** 打开 [GPT Image 2 中文图片编辑](https://flux-art.cn/zh/models/gpt-image-2)或 [English image editor](https://flux-art.cn/en/models/gpt-image-2)前，先确认是否有同一商品的两张实拍。模型可试背景整理；缺少状态图时先补拍，不把生成的第二个状态当成实物证据。[前后对比图制作与验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-before-after.md)
 
 **商品图少了一个接口？** 先比较下载图和同款、同一面的实拍。下载图完整而店铺卡片少了一角，改版位；下载图本身改写了接口，就用正确原片回退，再考虑是否打开上方工作台重做背景。[接口数量、遮挡与错款排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-port-count.md)
