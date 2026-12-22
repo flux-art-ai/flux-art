@@ -511,10 +511,15 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 | [Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro) | 历史专题；11 月 30 日公告列为暂停生成 | [EN](https://flux-art.cn/en/models/grok-imagine-image-pro) |
 | [Nano Banana 2 Lite](https://flux-art.cn/zh/models/nano-banana-2-lite) | 快速 1K 草图 | [EN](https://flux-art.cn/en/models/nano-banana-2-lite) |
 | [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro) | AI 信息图与精准改图 | [EN](https://flux-art.cn/en/models/seedream-5-0-pro) |
+| [Seedream 5.5](https://flux-art.cn/zh/models/seedream-5-5) | 图片生成与编辑；已有商品实拍时看[换背景与参考图取舍](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedream-5-5-product-background.md) | [EN](https://flux-art.cn/en/models/seedream-5-5) |
 | [HappyHorse 1.1](https://flux-art.cn/zh/models/happyhorse-1-1) | 电影感产品短片(视频) | [EN](https://flux-art.cn/en/models/happyhorse-1-1) |
 | [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) | 一致性图片编辑 | [EN](https://flux-art.cn/en/models/nano-banana-2) |
 | [Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0) | 产品视频与广告短片 | [EN](https://flux-art.cn/en/models/seedance-2-0) |
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长 | [EN](https://flux-art.cn/en/models/seedance-2-5) |
+| [Seedance 2.6](https://flux-art.cn/zh/models/seedance-2-6) | 首尾帧与多模态参考；需要 4K 镜头时先核对当前设定 | [EN](https://flux-art.cn/en/models/seedance-2-6) |
+| [Seedance 2.6 Flash](https://flux-art.cn/zh/models/seedance-2-6-flash) | 从首尾帧试拍不同运镜；独立于 2.6 标准版入口 | [EN](https://flux-art.cn/en/models/seedance-2-6-flash) |
+| [Wan 3.0](https://flux-art.cn/zh/models/wan-3-0) | 文字起步或使用图片、视频和音频参考 | [EN](https://flux-art.cn/en/models/wan-3-0) |
+| [Muse Video 2.0](https://flux-art.cn/zh/models/muse-video-2-0) | 文字、首帧与多模态参考；长片先核对当前时长和画幅 | [EN](https://flux-art.cn/en/models/muse-video-2-0) |
 | [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) | 商品参考图驱动的短视频，结合文字描述镜头动作 | [EN](https://flux-art.cn/en/models/minimax-h3) |
 | [Magi-2](https://flux-art.cn/zh/models/magi-2) | 文字或参考视频起步；有权使用的镜头可作为运镜参考 | [EN](https://flux-art.cn/en/models/magi-2) |
 | [HappyWan](https://flux-art.cn/zh/models/happywan) | 商品视频入口，当前模型页列出 2–45 秒与多种参考素材 | [EN](https://flux-art.cn/en/models/happywan) |
