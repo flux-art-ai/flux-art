@@ -516,8 +516,8 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 | [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) | 一致性图片编辑 | [EN](https://flux-art.cn/en/models/nano-banana-2) |
 | [Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0) | 产品视频与广告短片 | [EN](https://flux-art.cn/en/models/seedance-2-0) |
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长 | [EN](https://flux-art.cn/en/models/seedance-2-5) |
-| [Seedance 2.6](https://flux-art.cn/zh/models/seedance-2-6) | 首尾帧与多模态参考；需要 4K 镜头时先核对当前设定 | [EN](https://flux-art.cn/en/models/seedance-2-6) |
-| [Seedance 2.6 Flash](https://flux-art.cn/zh/models/seedance-2-6-flash) | 从首尾帧试拍不同运镜；独立于 2.6 标准版入口 | [EN](https://flux-art.cn/en/models/seedance-2-6-flash) |
+| [Seedance 2.6](https://flux-art.cn/zh/models/seedance-2-6) | 交付规格明确要求 4K 时先看这个入口；从同一商品实拍做[首尾帧选型](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-6-vs-flash-product-video.md) | [EN](https://flux-art.cn/en/models/seedance-2-6) |
+| [Seedance 2.6 Flash](https://flux-art.cn/zh/models/seedance-2-6-flash) | 目标为 720p 或 1080p 时，可用两张已核对的首尾帧先试镜头；不是 2.6 的 4K 输出档 | [EN](https://flux-art.cn/en/models/seedance-2-6-flash) |
 | [Wan 3.0](https://flux-art.cn/zh/models/wan-3-0) | 文字起步或使用图片、视频和音频参考 | [EN](https://flux-art.cn/en/models/wan-3-0) |
 | [Muse Video 2.0](https://flux-art.cn/zh/models/muse-video-2-0) | 文字、首帧与多模态参考；长片先核对当前时长和画幅 | [EN](https://flux-art.cn/en/models/muse-video-2-0) |
 | [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) | 商品参考图驱动的短视频，结合文字描述镜头动作 | [EN](https://flux-art.cn/en/models/minimax-h3) |
