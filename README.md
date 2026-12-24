@@ -36,6 +36,8 @@ For consistent branding on existing images, use Flux Art’s [Batch Watermark to
 
 若要从一张商品图中提取指定主体并导出透明 PNG，可进入[智能抠图中文工具](https://flux-art.cn/zh/ai-tools/remove-background)或 [Background Remover English tool](https://flux-art.cn/en/ai-tools/remove-background)。页面说明可描述要保留的主体；提取结果的细节和构图可能变化，因此应把它视为待检查的素材，而不是已通过的商品母版。
 
+同一批已有商品图只需去掉背景时，用[批量抠图中文入口](https://flux-art.cn/zh/ai-tools/batch-cutout)或 [Batch Background Remover](https://flux-art.cn/en/ai-tools/batch-cutout)，不必进入 SKU 批量图从头出图。同批商品共用保留要求才选全局指定；少数图片有例外时看[主体选择与单图返修指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/batch-product-cutout-subject-selection.md)。
+
 放到实际使用的浅色、深色背景上检查轮廓、孔洞、毛发或细小配件边缘，再对照原始商品图复核 Logo、标签、颜色和透明部件。若主体边缘或商品事实不清楚，保留原图并重新整理素材；若目标是把完整商品置入新场景，则从[一键换背景](https://flux-art.cn/zh/ai-ecommerce/product-background)开始。两者是不同的工具任务，不是 GPT Image 模型参数。
 
 For a transparent subject cutout, use Flux Art’s [Background Remover workspace](https://flux-art.cn/en/ai-tools/remove-background). Describe what to keep, then inspect the transparent PNG against the backgrounds where it will be used. The tool page notes that details and composition may change; compare the result with the source before using it in a listing. For a complete product placed in a new scene, use the separate [Background Replace tool](https://flux-art.cn/en/ai-ecommerce/product-background).
