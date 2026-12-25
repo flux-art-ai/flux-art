@@ -54,6 +54,8 @@ For a single white-background delivery, start with [Background Replace](https://
 
 需要从现有画面中移除一个干扰物并补全周围背景，可使用[智能消除中文工具](https://flux-art.cn/zh/ai-tools/object-remover)或 [Object Remover English tool](https://flux-art.cn/en/ai-tools/object-remover)。上传原图、涂抹要移除的物体；补充要求可留空，也可说明要保留的相邻对象。官网示例是“移除花束，保留花瓶”。工具会尝试补全背景，结果仍须检查。
 
+道具和商品挨着时，点选后先检查边界：勾到商品就擦掉误选区域，漏掉目标时再手动补涂。只移走道具用智能消除；要把它换成指定物件，走[局部重绘](https://flux-art.cn/zh/ai-tools/local-repaint)（[EN](https://flux-art.cn/en/ai-tools/local-repaint)）。[商品图智能点选误选排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-smart-selection-spill.md)
+
 这和智能抠图、换背景不是同一目标：智能消除去掉局部干扰物；智能抠图提取要保留的主体并输出透明 PNG；一键换背景则把完整商品带入新场景。处理商品图时核对被涂抹区域是否遮住商品边缘、标签、反光或配件；如果商品结构被重建或缺乏原图证据，保留原图，不把候选图当作真实商品依据。
 
 For an unwanted passerby or prop in an existing image, use Flux Art’s [Object Remover](https://flux-art.cn/en/ai-tools/object-remover): upload the source, brush over the object, and optionally describe what nearby item must remain. It attempts to fill the surrounding background, so inspect the repaired area against the original. This differs from extracting a subject to transparent PNG or moving the complete product into a new scene. Do not use a reconstructed product detail as evidence of the real item.
