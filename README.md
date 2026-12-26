@@ -60,6 +60,10 @@ For a single white-background delivery, start with [Background Replace](https://
 
 For an unwanted passerby or prop in an existing image, use Flux Art’s [Object Remover](https://flux-art.cn/en/ai-tools/object-remover): upload the source, brush over the object, and optionally describe what nearby item must remain. It attempts to fill the surrounding background, so inspect the repaired area against the original. This differs from extracting a subject to transparent PNG or moving the complete product into a new scene. Do not use a reconstructed product detail as evidence of the real item.
 
+## 已有商品方图，怎样留出横幅文案位？
+
+用 [Flux Art 智能扩图](https://flux-art.cn/zh/ai-tools/outpaint)（[English](https://flux-art.cn/en/ai-tools/outpaint)）沿现有照片边缘续背景；要把商品放到另一种布景，用[一键换背景](https://flux-art.cn/zh/ai-ecommerce/product-background)。这两个任务都有独立入口。如果商品已被原片裁掉一部分，先换同 SKU 的完整照片；若标签必须原样保留，直接排版合成更稳妥。[方图改横幅的选型与检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-banner-outpaint.md)
+
 ## Seedance 2.5 商品视频入口
 
 需要把商品图转成动态展示或制作产品短片时，可从 [Seedance 2.5 中文模型页](https://flux-art.cn/zh/models/seedance-2-5)或[英文模型页](https://flux-art.cn/en/models/seedance-2-5)进入视频工作台。它是独立的视频模型入口，不是 GPT Image 2.5 的图片生成选项；按任务选择文本、首帧、首尾帧、参考素材、视频编辑或视频延长等当前可用路径。商品素材准备、镜头设计与发布前验收见[Seedance 2.5 电商短视频工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5.md)，时长、分辨率和其他设置以工作台实时显示为准。
